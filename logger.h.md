@@ -1,8 +1,8 @@
 Provides a set of logging macros and supplies a macro for debug messages that are easily discarded. 
 These are valuable during the development process. All logging occurs on `stderr`.  
 
-In these examples the source code in [logger.c]() is the program that was compiled and executed.
-To view the source for the macros themselves check [logger.h]().
+In these examples the source code in [logger.c](https://github.com/team-teamwork/c-utilities/blob/master/logger.c) is the program that was compiled and executed.
+To view the source for the macros themselves check [logger.h](https://github.com/team-teamwork/c-utilities/blob/master/logger.h).
 
 To show debug messages compile using the `-DEBUGMSG` flag,
 
